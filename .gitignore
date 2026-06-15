@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/
+
+# Environment
+spam-classifier-env/
+
+# log
+*.log
+
+# Data
+data/
+
+# WANDB
+wandb/
+
+# OS files
+.DS_Store
+Thumbs.db
